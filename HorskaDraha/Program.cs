@@ -8,8 +8,8 @@
             int vek;
             int vyska;
 
-            Console.WriteLine("Vitejte na Horske Draze");
-            Console.WriteLine("Zadej sve jmeno");
+            Console.WriteLine("Vitejte na Horske Draze verze 2");
+            Console.WriteLine("Zadej sve jmeno a zmackni ENTER");
             jmeno = Console.ReadLine();
             Console.WriteLine("zadej vek");
             vek = int.Parse(Console.ReadLine()); //vysledek ReadLine obalit do konvertni funkce
